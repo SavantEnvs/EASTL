@@ -1,0 +1,6 @@
+project: savantenvs/EASTL
+target: fuzz-sort
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_sort
+    libfuzzer: true
+    timeout: 5

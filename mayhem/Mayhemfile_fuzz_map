@@ -1,0 +1,6 @@
+project: savantenvs/EASTL
+target: fuzz-map
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_map
+    libfuzzer: true
+    timeout: 5

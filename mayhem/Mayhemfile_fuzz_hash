@@ -1,0 +1,6 @@
+project: savantenvs/EASTL
+target: fuzz-hash
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_hash
+    libfuzzer: true
+    timeout: 5

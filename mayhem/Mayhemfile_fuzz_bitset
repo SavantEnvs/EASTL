@@ -1,0 +1,6 @@
+project: savantenvs/EASTL
+target: fuzz-bitset
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_bitset
+    libfuzzer: true
+    timeout: 5

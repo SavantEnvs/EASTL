@@ -1,0 +1,6 @@
+project: savantenvs/EASTL
+target: fuzz-sequence
+cmds:
+  - cmd: /mayhem/build-fuzz/fuzz_sequence
+    libfuzzer: true
+    timeout: 5
